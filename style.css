@@ -1,0 +1,36 @@
+:root{color-scheme:light dark;--on-accent:#fff;--bg:#FBF3E6;--card:#FFFDF8;--ink:#2B1D12;--muted:#6B5643;--line:#EBD9BE;--accent:#7A4E26;--soft:#F4E6D0}
+@media (prefers-color-scheme:dark){:root{--bg:#1E1610;--card:#2A2018;--ink:#F3E9DD;--muted:#C4B19B;--line:#3A2C20;--accent:#E2B47E;--soft:#3A2C20;--on-accent:#1E1610}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+header.top{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+header.top img{width:64px;height:64px;border-radius:15px}
+h1{font-size:32px;line-height:1.15;margin:0}
+.tag{color:var(--muted);margin:4px 0 0}
+nav.pages{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+nav.pages a{padding:6px 12px;border-radius:999px;background:var(--soft);text-decoration:none;font-size:15px;font-weight:600}
+nav.pages a[aria-current]{background:var(--accent);color:var(--on-accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+h2{font-size:22px;margin:0 0 8px}
+h3{font-size:17px;margin:18px 0 4px}
+p{margin:6px 0 10px}
+ul,ol{padding-left:22px;margin:6px 0 10px}
+li{margin:3px 0}
+.muted{color:var(--muted);font-size:15px}
+.toc{columns:2;column-gap:24px;padding-left:18px}
+@media (max-width:560px){.toc{columns:1}h1{font-size:27px}}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--muted);font-weight:400}
+details[open] summary::after{content:"–"}
+details p,details ul,details ol{color:var(--ink)}
+.contact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-block;padding:10px 16px;border-radius:12px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+footer{color:var(--muted);font-size:14px;text-align:center;margin-top:30px}
+.todo{background:#fff3cd;color:#664d03;border-radius:6px;padding:0 4px}
